@@ -1,6 +1,3 @@
-
-# INTRODUÇÃO
-
 O Aplicativo foi desenvolvido com o objetivo de ajudar pessoas com o cadastro de numeros em uma lista telefônica digital, auxiliando assim da melhor maneira os meios para realizar um consulta de numeros com agilidade, pois todos eles serão gravadas em banco de pesquisa, o usuário terá facilidade na hora de excluir contatos que por algum motivo esteja inativo ou por outros motivos pessoais, e ele também poderá realizar a edição dos numeros desejados.
 
 # MOTIVAÇÃO
