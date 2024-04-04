@@ -1,20 +1,8 @@
 
-# Aplicativo Móvel SAAEB
+# INTRODUÇÃO
 
+O Aplicativo foi desenvolvido com o objetivo de ajudar pessoas com o cadastro de numeros em uma lista telefônica digital, auxiliando assim da melhor maneira os meios para realizar um consulta de numeros com agilidade, pois todos eles serão gravadas em banco de pesquisa, o usuário terá facilidade na hora de excluir contatos que por algum motivo esteja inativo ou por outros motivos pessoais, e ele também poderá realizar a edição dos numeros desejados.
 
-O aplicativo móvel do SAAEB (Serviço Autônomo de Água e Esgoto de Barretos) é projetado para facilitar o acesso dos usuários aos serviços de água e saneamento. Com uma interface intuitiva, o aplicativo oferece uma variedade de funcionalidades:
+#MOTIVAÇÃO
 
-- **Fatura Digital:** Visualize e pague suas faturas diretamente pelo aplicativo.
-- **Trocar Nome:** Atualize o nome registrado na conta.
-- **Informar Leitura:** Informe a leitura do medidor de água.
-- **Falta de Água:** Reporte interrupções no fornecimento de água.
-- **Vazamentos:** Reporte vazamentos para rápida resolução.
-- **Resíduos:** Acesse informações sobre coleta de resíduos.
-- **Tarifas:** Consulte as tarifas atuais.
-- **Atendimento:** Entre em contato com o atendimento ao cliente.
-- **Histórico de Consumo:** Acompanhe seu histórico de consumo de água.
-- **Histórico de Solicitações:** Acompanhe o histórico de suas solicitações.
-- **Reparos e Manutenção:** Fique por dentro dos trabalhos de reparo e manutenção.
-- **Notícias:** Receba as últimas notícias e atualizações.
-
-Este aplicativo é uma ferramenta essencial para todos os usuários do SAAEB, proporcionando uma maneira conveniente de gerenciar seus serviços de água e saneamento.
+Realizamos o desenvolvimento desse aplicativo para ajudar pessoas que realizam anotações de números de forma antiquada, como em papéis e depois tem bastante dificuldade na hora de realizar buscas e edição dos mesmos, com esse app o usuário terá tudo guardado em banco de pesquisa, podendo adicionar quantos contatos ele desejar de maneira eficaz e simples, não tendo a possibilidade de perder contatos ou até mesmo se apagar nas folhas com o tempo.
