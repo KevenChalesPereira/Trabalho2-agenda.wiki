@@ -1,1 +1,1 @@
-Welcome to the Trabalho2 wiki!
+Documentação do projeto desenvolvido em sala de aula; O programa trata de uma agenda eletrônica para o cadastro de contatos, dando a possibilidade do usuário salvar números telefonicos, realizar edição do mesmo, fazer buscas e editar contatos.
