@@ -4,18 +4,20 @@
 
 - Criar Contato
 
-  O usuário informa os valores do combustível para identificar o melhor preço. ([Detalhes](Caso-de-Uso-Calcular-combustível))
+  O usuário informa um contato para ser salvo na agenda e ir para oo banco de dados (arquivo) . ([Detalhes](Criar-Contato))
 
 - Editar Contato
 
-  O usuário poderá informar os dados de consumo de combustível de seu carro. ([Detalhes](Editar-dados))
+  O usuário realiza a busca por contatos para conseguir realizar a edição de qualquer contato. ([Detalhes](Editar-Contato))
 
 - Buscar Contato 
 
-  O usuário confirma se deseja sair da aplicação e o programa é encerrado. ([Detalhes](Caso-de-Uso-Sair))
+  O usuario coloca um numero para realizar a busca e confirmar se o contato existe no sistema. ([Detalhes](Buscar-Contato))
 
 - Excluir Contato
 
-  O usuário confirma se deseja sair da aplicação e o programa é encerrado. ([Detalhes](Caso-de-Uso-Sair))
+  O usuario consegue colocar o contato que ele deseja que seja excluido. ([Detalhes](Excluir-Contato))
 
+- Sair
 
+  O usuário confirma se deseja sair da aplicação e o programa é encerrado. ([Detalhes](Sair))
