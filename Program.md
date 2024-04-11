@@ -1,1 +1,0 @@
-## Classe Padrão dos sistemas, responsável pela inicialização do sistema.
