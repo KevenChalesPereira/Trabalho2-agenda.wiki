@@ -35,4 +35,4 @@ Classe que armazena os dados de cada contato.
 
 **Retorno:**
 
-*O método não possui retorno.
+* O método não possui retorno.
