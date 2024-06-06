@@ -29,3 +29,17 @@ O sistema deverá possuir um menu com instruções numéricas contendo os requis
 
 #  Requisitos não funcionais do sistema
 
+## - RNF01 - Linguagem de programação
+ O sistema deve ser escrito na linguagem de programação C#, utilizando a versão 8.0.101 ou superior do .NET.
+
+## - RNF02 - Ambiente de execução
+ O sistema deve ser executado em ambiente Microsoft Windows, a partir da versão 10, em equipamento com processador com ao menos dois núcleos, 1GHz de frequência, 512MB de memória RAM e 4.5GB de espaço livre de disco.
+
+## - RNF03 - Manutenções
+ O sistema deve ser simples de manter, atualizar e corrigir em casos necessário.
+
+## - RNF04 - Usabilidade
+ O sistema deve ser simples para um usuário novo aprender, contendo textos de fácil entendimento e instruções simples de serem executadas.
+
+## - RNF05 - Confiabilidade
+ O sistema deve fornecer valores verdadeiros e precisos.
