@@ -9,8 +9,23 @@ namespace Trabalho2{
         - lista_temp2: List<string>
         - lista_numeros: List<string>
         - escolha_menu: int
+        - menu_dig: string
         - Contato: c
-       
+        - nome: string
+        - em: string
+        - num: string
+        - add_nv: string
+        - editar_c: contato
+        - contato_ed: string
+        - posicao: int
+        - tem:int
+        - indice: int
+        - tel_indice: string
+        - tel_ed: string
+        - contato_ex1: string
+        - excluiu: contato
+        
+
         + Main(args: string[]): void
     }
     
