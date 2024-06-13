@@ -1,0 +1,1 @@
+Os dados dos contatos são salvos em um arquivo de texto(txt), nesse arquivo cada contato é salvo em uma linha sendo cada uma das informações dos contatos nome, email e telefone separados por um digito denominado como separador.
