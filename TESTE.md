@@ -1,6 +1,12 @@
+```mermaid
+sequenceDiagram
+    participant User
+    participant Program
 User -> Main : Inicia o programa
-User -> Main : Seleciona "Adicionar novo número (1)"
-Main -> contato_existe : Verifica se o contato já existe
+User -> Main : Seleciona "Editar número (2)"
+Main -> contato_existe : Verifica se o contato existe
 contato_existe --> Main : Resultado da verificação
-Main -> escrever_arquivo : Escreve o contato no arquivo
+Main -> escrever_arquivo : Escreve o contato atualizado no arquivo
 escrever_arquivo --> Main : Confirmação da escrita
+
+```
