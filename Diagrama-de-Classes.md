@@ -1,12 +1,15 @@
 ```mermaid
 classDiagram
-note for Carro "tipo_car, con_eta e con_gas são propriedades do C#"
 namespace Trabalho2{
    
     class Program {
-        - carro: Carro
-        - calculo: Calc
-        - home: int
+        - separador: char
+        - lista_contatos: List<Contatos>
+        - lista_temp1: List<string>
+        - lista_temp2: List<string>
+        - lista_numeros: List<string>
+        - escolha_menu: int
+        - Contato: c
        
         + Main(args: string[]): void
     }
@@ -36,21 +39,6 @@ Método que inicia o sistema, precede todos outros métodos.
 Classe que armazena os dados de cada contato.
 
 ### Métodos:
-* editar( string n_nome, string n_telefone) :: void
- Método responsável por editar os dados de um contato, permitindo que o usuário altere suas informações.
-* excluir(string: nome, string: telefone, ) :: void
- Método responsável por editar os dados de um contato, permitindo que o usuário altere suas informações.
-
-**Entradas:**
-
-* nome: o nome de um contato.
-
-* telefone: o número de um contato.
-
-**Retorno:**
-
-* O método não possui retorno.
-
 * excluir() :: void
  Método que exclui um contato.
 
