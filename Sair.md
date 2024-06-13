@@ -1,4 +1,4 @@
-O caso de uso ocorre quando o usuário deseja sair da aplicação.
+Esta funcionalidade permite ao usuário encerrar a execução do programa. Ao selecionar a opção de sair, o programa fechará no mesmo momento, a não ser que o usuário esteja dentro de alguma funcionalidade do sistema, nesse caso irá aparecer uma mensagem de confirmação, perguntando se ele quer parmenecer ou voltar para o menu principal. 
 
 # Autores 
 Usuário.
