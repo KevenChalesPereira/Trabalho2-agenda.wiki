@@ -1,4 +1,4 @@
-O caso de uso ocorre quando o usuário deseja excluir algum numero da sua lista de contatos.
+Esta funcionalidade permite ao usuário excluir um contato da agenda. O usuário deve fornecer o nome do contato que deseja excluir. O programa remove o contato da lista e exibe uma mensagem de confirmação.
 
 # Autores 
 Usuário.
